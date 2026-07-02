@@ -1,0 +1,16 @@
+app = "dlms-relay-pgrd"
+primary_region = "sin"
+
+[build]
+
+[[services]]
+  internal_port = 4059
+  protocol = "tcp"
+  [[services.ports]]
+    port = 4059
+
+[[services]]
+  internal_port = 4060
+  protocol = "tcp"
+  [[services.ports]]
+    port = 4060

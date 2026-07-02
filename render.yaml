@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: dlms-relay-pgrd
+    runtime: docker
+    plan: free
+    envVars:
+      - key: DATA_PORT
+        value: 4059
+      - key: CTRL_PORT
+        value: 4060
